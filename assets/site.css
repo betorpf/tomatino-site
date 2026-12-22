@@ -1,0 +1,38 @@
+@font-face{font-family:"Big Shoulders Display";src:url(BigShouldersDisplay.ttf) format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(InstrumentSans.ttf) format("truetype");font-weight:400 700;font-display:swap}
+
+/* Tema Clássico do app */
+:root{color-scheme:light dark;--fundo:#f7eeee;--superficie:#fdfcfc;--texto:#2e1b1a;--suave:#675251;--linha:#dfcecd;--destaque:#b1251b}
+@media(prefers-color-scheme:dark){:root{--fundo:#1c1312;--superficie:#261d1c;--texto:#f2e9e9;--suave:#b1a1a0;--linha:#463635;--destaque:#e7685f}}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--texto);font:1.0625rem/1.65 "Instrument Sans",system-ui,sans-serif;overflow-wrap:break-word}
+.coluna{max-width:760px;margin:auto;padding:0 20px}
+h1,h2{font-family:"Big Shoulders Display",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.5rem,8vw,3.75rem);font-weight:800}
+h2{font-size:1.75rem;font-weight:700;margin-top:44px}
+p,ul{margin:12px 0 0}
+ul{padding-left:1.2em}
+li+li{margin-top:8px}
+li::marker{color:var(--destaque)}
+code{font-size:.9em;overflow-wrap:anywhere}
+a{color:var(--destaque);text-decoration:underline;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--destaque);outline-offset:3px;border-radius:4px}
+
+/* Topo e troca de idioma */
+header .coluna{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-top:16px;padding-bottom:16px}
+.marca{display:inline-flex;align-items:center;gap:12px;font:800 1.75rem/1 "Big Shoulders Display",system-ui,sans-serif}
+.marca img{display:block;border-radius:11px}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}
+nav a,footer a,footer span{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+nav a[aria-current]{color:var(--texto);font-weight:700;text-decoration:none}
+
+main{padding:32px 0 64px}
+.data{color:var(--suave)}
+.resumo{margin:28px 0 0;padding:24px;background:var(--superficie);border:1px solid var(--linha);border-radius:14px}
+.resumo p{margin:0}
+
+footer{border-top:1px solid var(--linha);color:var(--suave)}
+footer .coluna{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;padding-top:20px;padding-bottom:20px}
